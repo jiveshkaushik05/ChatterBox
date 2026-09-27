@@ -2,7 +2,7 @@
 
 ChatterBox is a feature-rich, full-stack real-time chat application built with the MERN stack (MongoDB, Express, React, Node.js) and Socket.io. It supports one-on-one and group chats, file sharing, and includes a comprehensive Admin Dashboard.
 
-**Live Frontend URL:** [https://chat-app-kappa-bice.vercel.app](https://chat-app-kappa-bice.vercel.app)
+
 
 ---
 
@@ -43,7 +43,7 @@ MONGO_URI=your_mongodb_uri
 JWT_SECRET=your_jwt_secret
 ADMIN_SECRET_KEY=supersecretadminkey
 NODE_ENV=PRODUCTION
-CLIENT_URL=https://chat-app-kappa-bice.vercel.app
+CLIENT_URL=
 
 # Cloudinary Config
 CLOUDINARY_CLOUD_NAME=your_cloud_name
@@ -62,7 +62,7 @@ VITE_SERVER=https://your-backend-url.onrender.com
 
 The application includes a restricted Admin Panel for platform oversight.
 
-- **Admin Login Route**: `https://chat-app-kappa-bice.vercel.app/admin`
+- **Admin Login Route**: ``
 - **Secret Key**: `supersecretadminkey`
 
 Once logged in, you can access the Dashboard at `/admin/dashboard`.
@@ -85,4 +85,4 @@ Once logged in, you can access the Dashboard at `/admin/dashboard`.
 ---
 
 ## 👨‍💻 Author
-**Rohit Ganguly**
+**Jivesh Kaushik**
